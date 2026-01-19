@@ -71,10 +71,9 @@ I enjoy solving real-world problems, learning new tools, and improving my develo
 
 ## 📫 Contact Me
 
-- 📧 Email: your-email@example.com  
-- 💼 LinkedIn: https://linkedin.com/in/your-profile  
-- 🌐 GitHub: https://github.com/your-username  
-
+- 📧 Email: muhammedjaseer595@gmail.com  
+- 💼 LinkedIn:https://www.linkedin.com/in/muhammad-jaseer-vp/   
+- 🌐 GitHub: https://github.com/jaseervp
 ---
 
 ## ⭐ GitHub Philosophy
